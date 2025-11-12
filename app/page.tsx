@@ -37,8 +37,8 @@ export default function Home() {
                 Запиши се за ранни новини
               </h2>
               <p className="mt-2 text-sm text-slate-500">
-                Въведи имейла си и стани част от първите, които ще пробват Sport
-                Platform.
+                Въведи имейла си и стани част от първите, които ще пробват Play
+                Together.
               </p>
               <form
                 action="https://aleeas.us15.list-manage.com/subscribe/post?u=23b276a6ba5db40b9fa0e76ba&id=a2b1c17082&f_id=00e9c2e1f0"
@@ -74,7 +74,7 @@ export default function Home() {
             <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl shadow-blue-100">
               <Image
                 src="/mockup.png"
-                alt="Мобилно приложение Sport Platform"
+                alt="Мобилно приложение Play Together"
                 width={900}
                 height={700}
                 className="h-auto w-full object-cover"
@@ -87,7 +87,7 @@ export default function Home() {
         <section className="mt-24">
           <div className="mx-auto max-w-4xl text-center">
             <p className="text-lg font-semibold uppercase tracking-wide text-blue-600">
-              Защо Sport Platform
+              Защо Play Together
             </p>
             <h2 className="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
               Създадена за активни хора, които търсят компания
@@ -116,7 +116,7 @@ export default function Home() {
 
       <footer className="border-t border-slate-200 bg-white py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 text-center text-sm text-slate-500 sm:flex-row sm:text-left">
-          <p>© 2025 Sport Platform. Всички права запазени.</p>
+          <p>© 2025 Play Together. Всички права запазени.</p>
           <p className="text-slate-400">
             Създадено с Next.js и Tailwind CSS за бърз старт.
           </p>

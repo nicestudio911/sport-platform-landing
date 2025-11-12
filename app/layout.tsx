@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Sport Platform | Намирай хора за спорт наблизо",
+  title: "Play Together | Намирай хора за спорт наблизо",
   description:
     "Организирай тренировки и спортни събития с хора на твоето ниво.",
 };
